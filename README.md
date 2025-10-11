@@ -31,22 +31,22 @@ and submitted credentials.
  100%
  4. Detailed Findings
  4.1 Email Sent
-  Recipient: akinyemiadedeji0@gmail.com
+  Recipient: mosesabdulai11@gmail.com
   Time Sent: 2025-02-10T22:18:22.43506744Z
 4.2 Email Opened
-  Recipient: akinyemiadedeji0@gmail.com
+  Recipient:mosesabdulai11@gmail.com
   Time Opened: 2025-02-10T22:18:22.43506744Z (assumed opened when email was sent)
  4.3 Link Clicked
-  Recipient: akinyemiadedeji0@gmail.com
+  Recipient: mosesabdulai11@gmail.com
   Time Clicked: 2025-02-10T22:20:23.202369748Z
   IP Address: 192.168.14.1
   User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, 
 like Gecko) Chrome/131.0.0.0 Safari/537.36
  4.4 Data Submitted
-  Recipient: akinyemiadedeji0@gmail.com
+  Recipient: mosesabdulai11@gmail.com
   Time Submitted: 2025-02-10T22:20:36.705368324Z
   Credentials Submitted:
- o Email: akinyemiadedeji0@gmail.com
+ o Email: mosesabdulai11@gmail.com
  o Password: password
   IP Address: 192.168.14.1
   User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, 
