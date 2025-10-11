@@ -28,7 +28,7 @@ Submitted Data 1	8%
 4.1	Email Sent: 12 targeted Finance addresses at 2025-05-10T22:18:22Z.
 •	Opens: 10 recipients opened the message within the first 90 seconds (most within 30–60s), indicating high attention to inbox items.
 •	Clicks: 6 recipients clicked the embedded link to the fake login page between 22:19:00 and 22:21:00 UTC. One clicker proceeded to submit credentials.
-•	Submitted credentials: One user submitted credentials at 2025-05-10T22:20:36. The captured credentials were the test address and password (email: mosesabdulai11@gmail.com
+•	Submitted credentials: One user submitted credentials at 2025-05-10T22:20:36.
 4.2	Email Opened 
 •	Recipient: sarah.banks@xxxx, jenny.rodriguez@xxxx, William.logan@xxxx, mateo.maias@xxxxx, samsonoso@xxxx, etc.
 •	Time Opened: 2025-05-10T22:18:22.43506744Z (assumed opened when email was sent) 
